@@ -1,0 +1,10 @@
+body {
+    color: rgb(251, 255, 253);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: rgb(10, 152, 81)
+}
+
+ol {
+  text-align: center;  
+}
